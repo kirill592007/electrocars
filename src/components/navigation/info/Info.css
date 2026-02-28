@@ -1,0 +1,23 @@
+.info{
+    display: flex;
+    column-gap: 20px;
+}
+.social{
+    display: flex;
+    align-items: center;
+    column-gap: 16px;
+}
+.phone{
+    display: flex;
+    align-items: center;
+    column-gap: 4px;
+}
+.phone .subtitle{
+    color: #fff;
+}
+@media (max-width: 768px) {
+    .info{
+        flex-direction: column;
+        row-gap: 20px;
+    }
+}

@@ -1,0 +1,28 @@
+.footer{
+    background-color: #797C7D;
+    padding: 96px 0;
+}
+.footer__bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 76px;
+}
+.footer .subtitle{
+    color: #ffffff;
+}
+.footer .button{
+    width: 180px;
+    padding: 11px 0;
+}
+.footer .active{
+    border-bottom: 1px solid #ffffff;
+}
+@media (max-width: 768px) {
+    .footer{
+        padding: 50px 0;
+    }
+    .footer img, .footer .info{
+        display: none;
+    }
+}

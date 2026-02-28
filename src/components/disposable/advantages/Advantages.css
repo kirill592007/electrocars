@@ -1,0 +1,16 @@
+.advantages{
+    padding: 96px 0;
+    background-color: #EEEEEE;
+}
+.advantagesItems{
+    margin-top: 68px;
+    display: flex;
+    row-gap: 42px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+@media (max-width: 426px) {
+    .advantages .subtitle{
+        font-size: 13px;
+    }
+}

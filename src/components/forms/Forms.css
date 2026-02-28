@@ -1,0 +1,119 @@
+.form__content{
+    display: flex;
+    position: relative;
+}
+.form__right{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    padding: 30px 50px;
+    justify-content: center;
+    align-items: center;
+}
+.form__bottom{
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+.form__text_center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form__text_center .subtitle, .form__text_center h1, .form__text_center h2, .form__text_center h3{
+    text-align: center;
+}
+.form__img{
+    width: 49%;
+    border-radius: 10px;
+}
+.open__stations{
+    padding: 100px 0;
+}
+.userAgreement{
+    padding: 20px;
+}
+.form__radio_box{
+    display: flex;
+    column-gap: 5px;
+}
+.form__date{
+    display: flex;
+    justify-content: space-between;
+}
+.form__bottom .button{
+    width: 100%;
+}
+.link{
+    cursor: pointer;
+    border-bottom: 1px solid gray;
+}
+.form__date_box{
+    width: 49%;
+}
+.form__status{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 20px;
+}
+.form__status .title__20{
+    text-align: center;
+}
+.form__status_img{
+    width: 50px;
+}
+.form__loader{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px dashed blue;
+    animation-name: form__loader_animation;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+@keyframes form__loader_animation {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.form__cross, .form__cross::before{
+    width: 20px;
+    height: 3px;
+    background-color: #000000;
+    position: absolute;
+    cursor: pointer;
+}
+.form__cross{
+    transform: rotate(45deg);
+    top: 20px;
+    right: 20px;
+}
+.form__cross::before{
+    content: "";
+    transform: rotate(90deg);
+}
+@media (max-width: 768px) {
+    .form__right{
+        padding: 30px 30px;
+    }
+}
+@media (max-width: 676px) {
+    .form__img{
+       display: none;
+    }
+    .form__status{
+        padding: 20px;
+    }
+    .form__content{
+        justify-content: center;
+    }
+}
+@media (max-width: 426px) {
+    .form__right{
+        padding: 30px 10px;
+    }
+}

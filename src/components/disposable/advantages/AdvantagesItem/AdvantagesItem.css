@@ -1,0 +1,19 @@
+.advantagesItem{
+    display: flex;
+    column-gap: 18px;
+}
+.advantagesItem__content{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+.advantagesItem__img{
+    width: 76px;
+    height: 76px;
+}
+@media (max-width: 768px) {
+    .advantagesItem__img{
+        width: 50px;
+        height: 50px;
+    }
+}

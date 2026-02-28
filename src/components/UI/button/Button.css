@@ -1,0 +1,44 @@
+.button{
+    border-radius: 43px;
+    padding: 17px 0;
+    width: 263px;
+    font-size: 15px;
+    color: #fff;
+    transition: 0.4s;
+    cursor: pointer;
+}
+.green__button{
+    background: linear-gradient(#19E270, #077A34);
+    border: 1px solid #077A34;
+}
+.red__button{
+    background: linear-gradient(#DD463D, #A8180F);
+    border: 1px solid #A8180F;
+}
+.green__button:hover{
+    background: #fff;
+    color: #18DE6E;
+    border: 1px solid #18DE6E;
+}
+.red__button:hover{
+    background: #fff;
+    color: #E31E24;
+    border: 1px solid #E31E24;
+}
+@media (hover: none) and (max-width: 992px){
+    .green__button:hover{
+        color: #fff;
+        background: linear-gradient(#19E270, #077A34);
+    }
+    .red__button{
+        color: #fff;
+        background: linear-gradient(#DD463D, #A8180F);
+    }
+}
+@media (max-width: 576px) {
+    .button{
+        padding: 10px 0;
+        width: 190px;
+        font-size: 13px;
+    }
+}

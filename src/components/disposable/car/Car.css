@@ -1,0 +1,102 @@
+.car{
+    padding: 70px 0;
+}
+.car__content{
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+}
+.car__top{
+    display: flex;
+    justify-content: space-between;
+}
+.car__info{
+    width: 40%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 10px;
+    -webkit-box-shadow: 4px 4px 29px 0 rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 4px 4px 29px 0 rgba(34, 60, 80, 0.2);
+    box-shadow: 4px 4px 29px 0 rgba(34, 60, 80, 0.2);
+}
+.car__info_block{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 5px;
+}
+.car__info_title{
+    font-size: 15px;
+}
+.car__main_img{
+    width: 50%;
+    height: 365px;
+    border-radius: 10px;
+}
+.car__description{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.car__images{
+    display: flex;
+    column-gap: 10px;
+}
+.car__img{
+    width: auto;
+    height: 131px;
+    cursor: pointer;
+}
+.car__images_block{
+    display: flex;
+    column-gap: 10px;
+    overflow-x: scroll;
+    -ms-overflow-style: none;
+}
+.car__images_block::-webkit-scrollbar {
+    display: none;
+}
+@media (max-width: 768px) {
+    .car__main_img{
+        width: 57%;
+    }
+}
+@media (max-width: 676px) {
+    .car__top{
+        flex-direction: column-reverse;
+        row-gap: 20px;
+    }
+    .car__info{
+        row-gap: 10px;
+        width: 100%;
+    }
+    .car__main_img{
+        width: 100%;
+    }
+}
+@media (max-width: 426px) {
+    .car__main_img{
+        height: 290px;
+    }
+    .car__img{
+        height: 100px;
+    }
+}
+@media (max-width: 376px) {
+    .car__main_img{
+        height: 250px;
+    }
+}
+@media (max-width: 320px) {
+    .car__info .title__small{
+        font-size: 20px;
+    }
+    .car__info .subtitle, .car__info_title{
+        font-size: 13px;
+    }
+    .car__main_img{
+        height: 200px;
+    }
+}
